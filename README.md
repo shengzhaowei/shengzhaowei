@@ -1,4 +1,4 @@
-### 盛兆威 · Shengzhaowei
+### Shane wei
 
 **AI Agent Developer** · Python · Java · TypeScript
 
